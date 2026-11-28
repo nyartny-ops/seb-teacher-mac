@@ -1,0 +1,134 @@
+2026-11-28 12:17:50.734 Df Safe Exam Browser[10395:7bad] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-11-28 12:17:51.071 Df Safe Exam Browser[10395:7bad] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-11-28 12:17:55.795 Df Safe Exam Browser[10395:7bad] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-11-28 12:17:55.798 Df Safe Exam Browser[10395:7bad] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-11-28 12:17:56.132 Df Safe Exam Browser[10395:7bad] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-11-28 12:17:56.469 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access quirks from WebPrivacy.
+2026-11-28 12:17:56.469 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access user agent string quirks from WebPrivacy.
+2026-11-28 12:17:56.480 Df Safe Exam Browser[10395:7f15] [com.apple.xpc:connection] [0x600003da2b20] failed to do a bootstrap look-up: xpc_error=[3: No such process]
+2026-11-28 12:17:56.480 Df Safe Exam Browser[10395:7f15] [com.apple.xpc:connection] [0x600003da2b20] invalidated after a failed init
+2026-11-28 12:17:56.482 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b80c9f0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.482 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b80c9f0] invalidated after a failed init
+2026-11-28 12:17:56.484 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41ba0ad30] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.484 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41ba0ad30] invalidated after a failed init
+2026-11-28 12:17:56.484 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b90f670] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.484 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b90f670] invalidated after a failed init
+2026-11-28 12:17:56.485 E  com.apple.WebKit.GPU[10658:7e63] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7ff41ba051e0
+2026-11-28 12:17:56.521 F  com.apple.WebKit.GPU[10658:7e63] [com.apple.CarbonCore:sharedcache] checkinWithServer Failed bootstrap_lookup2 for name of coreservicesd, kern_return_t=#1100/0x44c Permission denied name=com.apple.CoreServices.coreservicesd
+2026-11-28 12:17:56.660 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf97209940] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.660 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf97209940] invalidated after a failed init
+2026-11-28 12:17:56.662 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf9720a550] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.662 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf9720a550] invalidated after a failed init
+2026-11-28 12:17:56.663 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf9710bf80] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.663 Df com.apple.WebKit.Networking[10707:7f1c] [com.apple.xpc:connection] [0x7faf9710bf80] invalidated after a failed init
+2026-11-28 12:17:56.663 E  com.apple.WebKit.Networking[10707:7f1c] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7faf9720a380
+2026-11-28 12:17:56.705 Df com.apple.WebKit.Networking[10707:7f34] [com.apple.xpc:connection] [0x7faf9670af90] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.705 Df com.apple.WebKit.Networking[10707:7f34] [com.apple.xpc:connection] [0x7faf9670af90] invalidated after a failed init
+2026-11-28 12:17:56.708 Df com.apple.WebKit.Networking[10707:7f1e] [com.apple.xpc:connection] [0x7faf9670b430] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.708 Df com.apple.WebKit.Networking[10707:7f1e] [com.apple.xpc:connection] [0x7faf9670b430] invalidated after a failed init
+2026-11-28 12:17:56.708 Df com.apple.WebKit.Networking[10707:7f1e] [com.apple.xpc:connection] [0x7faf96718a80] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.708 Df com.apple.WebKit.Networking[10707:7f1e] [com.apple.xpc:connection] [0x7faf96718a80] invalidated after a failed init
+2026-11-28 12:17:56.721 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb009ff0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.721 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb009ff0] invalidated after a failed init
+2026-11-28 12:17:56.721 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.CFPasteboard:general] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:17:56.721 E  com.apple.WebKit.WebContent[10663:7e7a] [com.apple.CFPasteboard:general] Connection to 'pboard' server had an error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:17:56.722 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.CFPasteboard:general] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:17:56.736 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb23af90] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.736 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb23af90] invalidated after a failed init
+2026-11-28 12:17:56.737 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb10eb50] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.737 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb10eb50] invalidated after a failed init
+2026-11-28 12:17:56.738 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb010c10] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:56.738 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb010c10] invalidated after a failed init
+2026-11-28 12:17:56.738 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7fcdbb10e9b0
+2026-11-28 12:17:56.786 E  Safe Exam Browser[10395:7bad] [com.apple.os_debug_log:] assertion failed: 24G830: libxpc.dylib + 87364 [FE3548E0-ECF4-389B-86AB-F652E03D96C4]: 0x87
+2026-11-28 12:17:56.874 Df com.apple.WebKit.WebContent[10663:7e76] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-11-28 12:17:57.001 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-11-28 12:17:57.001 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb213db0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:57.001 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb213db0] invalidated after a failed init
+2026-11-28 12:17:57.002 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.SkyLight:default] Set a breakpoint at SLSLogBreak to catch errors/faults as they are logged.
+2026-11-28 12:17:57.005 F  com.apple.WebKit.WebContent[10663:7e76] [com.apple.CarbonCore:sharedcache] checkinWithServer Failed bootstrap_lookup2 for name of coreservicesd, kern_return_t=#1100/0x44c Permission denied name=com.apple.CoreServices.coreservicesd
+2026-11-28 12:17:57.005 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.CarbonCore:FileIDMap] FSNode_SetFSSharedDeviceInfo failed to fetch IOKit properties for <private>
+2026-11-28 12:17:57.005 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.CarbonCore:FileIDMap] FSNode_SetFSSharedDeviceInfo failed to fetch IOKit properties for <private>
+2026-11-28 12:17:57.045 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb11c640] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:17:57.045 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb11c640] invalidated after a failed init
+2026-11-28 12:17:57.045 E  com.apple.WebKit.WebContent[10663:7e76] [com.apple.coreaudio:audiocomp] AudioComponentPluginMgr.mm:590   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 159 - Sandbox restriction." UserInfo={NSDebugDescription=The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 159 - Sandbox restriction.}
+2026-11-28 12:17:57.045 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:Process] 0x111002c20 - [PID=10663] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-11-28 12:17:57.050 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:Process] 0x111002c20 - [PID=10663] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-11-28 12:17:57.050 Df com.apple.WebKit.WebContent[10663:7e76] [com.apple.xpc:connection] [0x7fcdbb227480] activating connection: mach=false listener=false peer=false name=com.apple.audio.SandboxHelper
+2026-11-28 12:17:57.051 Df Safe Exam Browser[10395:7f25] [com.apple.WebKit:ProcessSuspension] 0x111006de0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'XPCConnectionTerminationWatchdog' for process with PID=10663
+2026-11-28 12:17:57.052 Df Safe Exam Browser[10395:7bb3] [com.apple.xpc:connection] [0x600003d921c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-11-28 12:17:57.053 E  Safe Exam Browser[10395:7f25] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSServiceErrorDomain Code=1 "(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)" UserInfo={NSLocalizedFailureReason=(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)}>
+2026-11-28 12:17:57.053 E  Safe Exam Browser[10395:7f25] [com.apple.WebKit:ProcessSuspension] 0x111006de0 - ProcessAssertion::acquireSync Failed to acquire RBS assertion 'XPCConnectionTerminationWatchdog' for process with PID=10663, error: Error Domain=RBSServiceErrorDomain Code=1 "(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)" UserInfo={NSLocalizedFailureReason=(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)}
+2026-11-28 12:17:57.055 E  Safe Exam Browser[10395:7f25] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSServiceErrorDomain Code=1 "(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)" UserInfo={NSLocalizedFailureReason=(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)}>
+2026-11-28 12:17:57.055 E  Safe Exam Browser[10395:7f25] [com.apple.WebKit:ProcessSuspension] 0x11100a200 - ProcessAssertion::acquireSync Failed to acquire RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=10663, error: Error Domain=RBSServiceErrorDomain Code=1 "(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)" UserInfo={NSLocalizedFailureReason=(target is not running or doesn't have entitlement com.apple.runningboard.assertions.webkit AND originator doesn't have entitlement com.apple.runningboard.assertions.webkit)}
+2026-11-28 12:18:00.534 Df Safe Exam Browser[10395:7bad] [com.apple.AppKit:AutomaticTermination] void _updateToReflectAutomaticTerminationState(void) Setting _kLSApplicationWouldBeTerminatedByTALKey=0
+2026-11-28 12:18:11.182 E  com.apple.WebKit.Networking[10707:7f37] [com.apple.runningboard:connection] The sandbox in this process does not allow access to RunningBoard.
+2026-11-28 12:18:11.183 E  com.apple.WebKit.Networking[10707:8327] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=NSCocoaErrorDomain Code=4099 "Couldn’t communicate with a helper application." UserInfo={NSLocalizedFailureReason=The connection does not exist}>
+2026-11-28 12:18:11.183 E  com.apple.WebKit.Networking[10707:8327] (CFNetwork) Failed to acquire assertion: Error Domain=NSCocoaErrorDomain Code=4099 UserInfo={NSLocalizedFailureReason=The connection does not exist}
+2026-11-28 12:18:11.183 E  com.apple.WebKit.Networking[10707:8327] (CFNetwork) Unhandled assertion acquisition failure, bailing out
+2026-11-28 12:18:11.205 E  com.apple.WebKit.Networking[10707:7f37] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=NSCocoaErrorDomain Code=4099 "Couldn’t communicate with a helper application." UserInfo={NSLocalizedFailureReason=The connection does not exist}>
+2026-11-28 12:18:11.205 E  com.apple.WebKit.Networking[10707:7f37] (CFNetwork) Failed to acquire assertion: Error Domain=NSCocoaErrorDomain Code=4099 UserInfo={NSLocalizedFailureReason=The connection does not exist}
+2026-11-28 12:18:11.205 E  com.apple.WebKit.Networking[10707:7f37] (CFNetwork) Unhandled assertion acquisition failure, bailing out
+2026-11-28 12:18:11.471 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9110fa30] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.471 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9110fa30] invalidated after a failed init
+2026-11-28 12:18:11.471 E  com.apple.WebKit.WebContent[11058:832a] [com.apple.CFPasteboard:general] Connection to 'pboard' server had an error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:18:11.471 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.CFPasteboard:general] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:18:11.472 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.CFPasteboard:general] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x7ff84cba1f10> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x7ff84cba20a8> { length = 18, contents = "Connection invalid" }
+Invalidation reason: failed at lookup with error 159 - Sandbox restriction
+2026-11-28 12:18:11.483 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb90719c00] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.483 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb90719c00] invalidated after a failed init
+2026-11-28 12:18:11.485 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb907208b0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.485 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb907208b0] invalidated after a failed init
+2026-11-28 12:18:11.485 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9100d590] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.485 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9100d590] invalidated after a failed init
+2026-11-28 12:18:11.485 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7fbb90708bb0
+2026-11-28 12:18:11.534 Df com.apple.WebKit.WebContent[11058:8328] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-11-28 12:18:11.547 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-11-28 12:18:11.547 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9101d970] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.547 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9101d970] invalidated after a failed init
+2026-11-28 12:18:11.547 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.SkyLight:default] Set a breakpoint at SLSLogBreak to catch errors/faults as they are logged.
+2026-11-28 12:18:11.550 F  com.apple.WebKit.WebContent[11058:8328] [com.apple.CarbonCore:sharedcache] checkinWithServer Failed bootstrap_lookup2 for name of coreservicesd, kern_return_t=#1100/0x44c Permission denied name=com.apple.CoreServices.coreservicesd
+2026-11-28 12:18:11.550 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.CarbonCore:FileIDMap] FSNode_SetFSSharedDeviceInfo failed to fetch IOKit properties for <private>
+2026-11-28 12:18:11.551 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.CarbonCore:FileIDMap] FSNode_SetFSSharedDeviceInfo failed to fetch IOKit properties for <private>
+2026-11-28 12:18:11.564 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.network:] networkd_settings_read_from_file Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exception.
+2026-11-28 12:18:11.564 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.network:] networkd_settings_read_from_file Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exception.
+2026-11-28 12:18:11.568 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb91210b10] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.568 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb91210b10] invalidated after a failed init
+2026-11-28 12:18:11.568 E  com.apple.WebKit.WebContent[11058:8328] [com.apple.coreaudio:audiocomp] AudioComponentPluginMgr.mm:590   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 159 - Sandbox restriction." UserInfo={NSDebugDescription=The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 159 - Sandbox restriction.}
+2026-11-28 12:18:11.574 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9103acd0] activating connection: mach=false listener=false peer=false name=com.apple.audio.SandboxHelper
+2026-11-28 12:18:11.574 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9103acd0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.574 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.xpc:connection] [0x7fbb9103acd0] invalidated after a failed init
+2026-11-28 12:18:11.574 Df com.apple.WebKit.WebContent[11058:8328] (AudioToolboxCore)   SandboxHelperClient.cpp:120    IsComponentSandboxSafeInThisProcess: the XPC service was invalid
+2026-11-28 12:18:11.574 Df com.apple.WebKit.WebContent[11058:8328] (AudioToolboxCore)   SandboxHelperClient.cpp:120    IsComponentSandboxSafeInThisProcess: the XPC service was invalid
+2026-11-28 12:18:11.615 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-11-28 12:18:11.622 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b81c670] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.622 Df com.apple.WebKit.GPU[10658:7e63] [com.apple.xpc:connection] [0x7ff41b81c670] invalidated after a failed init
+2026-11-28 12:18:11.714 Df com.apple.WebKit.WebContent[11058:8329] [com.apple.SkyLight:default] Failed to look up the port for "com.apple.windowserver.active" (1100)
+2026-11-28 12:18:11.724 E  com.apple.WebKit.GPU[10658:7e66] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-11-28 12:18:11.724 E  com.apple.WebKit.GPU[10658:7e66] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-11-28 12:18:11.827 E  com.apple.WebKit.GPU[10658:7e66] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-11-28 12:18:11.827 E  com.apple.WebKit.GPU[10658:7e66] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-11-28 12:18:11.862 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:Process] 0x111002c20 - [PID=11058] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-11-28 12:18:11.968 Df com.apple.WebKit.GPU[10658:7e66] [com.apple.xpc:connection] [0x7ff41af25dd0] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2026-11-28 12:18:11.968 Df com.apple.WebKit.GPU[10658:7e66] [com.apple.xpc:connection] [0x7ff41af25dd0] invalidated after a failed init
+2026-11-28 12:18:12.021 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-11-28 12:18:12.022 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:Process] 0x111002c20 - [PID=11058] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-11-28 12:18:12.227 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request allowed query parameters from WebPrivacy.
+2026-11-28 12:18:12.245 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-11-28 12:18:12.245 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:Process] 0x111002c20 - [PID=11058] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-11-28 12:18:12.252 Df com.apple.WebKit.WebContent[11058:8328] [com.apple.WebKit:Network] 0x110039000 - [pageID=28, frameID=31, isMainFrame=1] DocumentLoader::setMainDocumentError: (type=3, code=-999)
+2026-11-28 12:18:12.257 Df com.apple.WebKit.Networking[10707:8381] [com.apple.CFNetwork:Summary] Task <DAB7F1EB-55A8-482E-81FD-459E217ECE60>.<3> summary for task failure {transaction_duration_ms=25, response_status=-1, connection=1, reused=1, reused_after_ms=69, request_start_ms=0, request_duration_ms=0, response_start_ms=0, response_duration_ms=0, request_bytes=100, request_throughput_kbps=638, response_bytes=0, response_throughput_kbps=-9223372036854775808, cache_hit=false}
+2026-11-28 12:18:12.257 Df com.apple.WebKit.Networking[10707:8381] [com.apple.CFNetwork:Default] Task <DAB7F1EB-55A8-482E-81FD-459E217ECE60>.<3> finished with error [-999] Error Domain=NSURLErrorDomain Code=-999 UserInfo={NSErrorFailingURLStringKey=<private>, NSErrorFailingURLKey=<private>, _NSURLErrorRelatedURLSessionTaskErrorKey=<private>, _NSURLErrorFailingURLSessionTaskErrorKey=<private>, NSLocalizedDescription=<private>}
+2026-11-28 12:18:13.004 E  Safe Exam Browser[10395:7bad] [com.apple.WebKit:ResourceLoadStatistics] Failed to request restricted opener domains from WebPrivacy
+2026-11-28 12:18:27.112 Df Safe Exam Browser[10395:7bad] [com.apple.WebKit:ProcessSuspension] 0x111006de0 - ~ProcessAssertion: Releasing process assertion 'XPCConnectionTerminationWatchdog' for process with PID=10663

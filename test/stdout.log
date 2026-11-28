@@ -1,0 +1,9 @@
+2026-11-28 12:17:56.344 Safe Exam Browser[10395:31661] [TeacherPanel] Applied teacher settings (preset: Стандартный)
+2026-11-28 12:17:58.634 Safe Exam Browser[10395:31661] [TeacherPanel] Autotest stage: 1-panel
+2026-11-28 12:18:02.638 Safe Exam Browser[10395:31661] [TeacherPanel] Autotest stage: 2-settings
+2026-11-28 12:18:06.188 Safe Exam Browser[10395:31661] [TeacherPanel] Autotest stage: 3-settings-bottom
+2026-11-28 12:18:09.894 Safe Exam Browser[10395:31661] [TeacherPanel] Applied teacher settings (preset: Свой)
+2026-11-28 12:18:09.894 Safe Exam Browser[10395:31661] [TeacherPanel] Color guard started
+2026-11-28 12:18:30.088 Safe Exam Browser[10395:31661] [TeacherPanel] Autotest stage: 4-exam
+2026-11-28 12:18:47.984 Safe Exam Browser[10395:31661] [TeacherPanel] Screen colors changed during exam: Тёмная тема
+2026-11-28 12:18:55.964 Safe Exam Browser[10395:31661] [TeacherPanel] Screen colors changed during exam: Тёмная тема

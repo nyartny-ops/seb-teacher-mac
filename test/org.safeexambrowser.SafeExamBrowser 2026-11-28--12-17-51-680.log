@@ -1,0 +1,892 @@
+2026/11/28 12:17:51:678  ---------- STARTING UP SEB - INITIALIZE SETTINGS -------------
+2026/11/28 12:17:51:678  (log continues in the same file if the current settings keep the default log directory, otherwise in another file in the configured directory)
+2026/11/28 12:17:51:679  Temporary startup log directory: /Users/runner/Library/Logs/Safe Exam Browser
+2026/11/28 12:17:51:681  Safe Exam Browser version 3.7.2b1 (Build 15A1A)
+2026/11/28 12:17:51:682  Bundle ID: org.safeexambrowser.SafeExamBrowser, executable: Safe Exam Browser
+2026/11/28 12:17:51:682  OS version macOS Version 15.7.9 (Build 24G830)
+2026/11/28 12:17:51:682  Local hostname: sat12-jr311-570accd8-ffaa-43c3-b75a-f636d088cd84-16555E7B4FB7
+2026/11/28 12:17:51:682  Device name: sat12-jr311-570accd8-ffaa-43c3-b75a-f636d088cd84-16555E7B4FB7
+2026/11/28 12:17:51:682  User name: runner
+2026/11/28 12:17:51:682  Full user name: runner
+2026/11/28 12:17:51:682  Setting local client settings (NSUserDefaults)
+2026/11/28 12:17:51:709  -[SEBKeychainManager retrieveKeyWithID:]: SecItemCopyMatching failed with error: Error Domain=NSOSStatusErrorDomain Code=-25300 "errKCItemNotFound / errSecItemNotFound: / The item cannot be found."
+2026/11/28 12:17:51:710  UserDefaults key not found, probably it wasn't yet existing, creating a new one.
+2026/11/28 12:17:51:736  Generated UserDefaults key as there was none defined yet.
+2026/11/28 12:17:51:740  Updating UserDefaults key
+2026/11/28 12:17:51:775  -[NSUserDefaults(SEBEncryptedUserDefaults) storeSEBDictionary:]
+2026/11/28 12:17:51:775  -[NSUserDefaults(SEBEncryptedUserDefaults) storeSEBDefaultSettings]
+2026/11/28 12:17:54:755  libSEBSupport marker not present (open source build) - continuing.
+2026/11/28 12:17:54:878  DCAppAttestService is not available, despite running on macOS >= 11
+2026/11/28 12:17:54:880  DeviceCheck API is not supported on the current device.
+2026/11/28 12:17:54:882  [SEBCryptor updateEncryptedUserDefaults:1, generateNewSalt:0 newChecksum]
+2026/11/28 12:17:54:891  Generated BrowserExamKey salt as there was none defined yet.
+2026/11/28 12:17:55:067  Settings changed.
+2026/11/28 12:17:55:264  Updated ConfigKey.
+2026/11/28 12:17:55:271  Local preferences (client settings) set
+2026/11/28 12:17:55:283  No deployed SEB client settings (SEBClientSettings.seb) found in Library/Preferences/; starting up with the local client configuration.
+2026/11/28 12:17:55:285  ---------- INITIALIZING SEB - STARTING SESSION -------------
+2026/11/28 12:17:55:285  Log directory: /Users/runner/Library/Logs/Safe Exam Browser (default)
+2026/11/28 12:17:55:286  Safe Exam Browser version 3.7.2b1 (Build 15A1A)
+2026/11/28 12:17:55:286  Bundle ID: org.safeexambrowser.SafeExamBrowser, executable: Safe Exam Browser
+2026/11/28 12:17:55:286  OS version macOS Version 15.7.9 (Build 24G830)
+2026/11/28 12:17:55:286  Local hostname: sat12-jr311-570accd8-ffaa-43c3-b75a-f636d088cd84-16555E7B4FB7
+2026/11/28 12:17:55:286  Device name: sat12-jr311-570accd8-ffaa-43c3-b75a-f636d088cd84-16555E7B4FB7
+2026/11/28 12:17:55:286  User name: runner
+2026/11/28 12:17:55:286  Full user name: runner
+2026/11/28 12:17:55:525  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.assistant.support
+2026/11/28 12:17:55:581  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.speech.recognition.AppleSpeechRecognition.prefs
+2026/11/28 12:17:55:606  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.assistant.support
+2026/11/28 12:17:55:630  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.Spotlight
+2026/11/28 12:17:55:665  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.controlcenter
+2026/11/28 12:17:55:698  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.touchbar.agent
+2026/11/28 12:17:55:700  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.touchbar.agent
+2026/11/28 12:17:55:864  -[SEBController awakeFromNib]
+2026/11/28 12:17:55:870  App <NSRunningApplication: 0x600002ca7680 (com.apple.finder - 412) LSASN:{hi=0x0;lo=0xf00f}> owns menu bar
+2026/11/28 12:17:55:930  -[SEBController applicationWillFinishLaunching:]
+2026/11/28 12:17:56:042  launched app localizedName: Safe Exam Browser, bundleID: org.safeexambrowser.SafeExamBrowser executableURL: file:///Applications/Safe%20Exam%20Browser.app/Contents/MacOS/Safe%20Exam%20Browser
+2026/11/28 12:17:56:045  Invoked applicationShouldOpenUntitledFile with answer NO!
+2026/11/28 12:17:56:049  -[SEBController applicationDidFinishLaunching:]
+2026/11/28 12:17:56:376  orderFront About Window
+2026/11/28 12:17:56:382  -[AboutWindowController showAboutWindowForSeconds:] Close About SEB window after a delay of 2 seconds
+2026/11/28 12:17:56:382  -[SEBController didFinishLaunchingWithSettings]
+2026/11/28 12:17:56:382  Using lockdownModePolicyEnforceClassic
+2026/11/28 12:17:56:382  isAACEnabled = 0
+2026/11/28 12:17:56:383  -[SEBBrowserController init]
+2026/11/28 12:17:56:400  documentController: <NSDocumentController: 0x6000017378c0> didCloseAll: 1 contextInfo: (null)
+2026/11/28 12:17:56:434  -[SEBBrowserController resetBrowser] Cookies, caches and credential stores are being reset when starting new browser session (examSessionClearCookiesOnStart = true)
+2026/11/28 12:17:56:435  hideWiFiControls is set - not requesting Location Services authorization.
+2026/11/28 12:17:56:435  -[SEBController conditionallyInitSEBWithCallback:selector:]
+2026/11/28 12:17:56:435  -[SEBController conditionallyInitSEBWithCallback:selector:]: Showing teacher panel before starting the session.
+2026/11/28 12:17:56:435  Attempting to close About SEB window <AboutWindow: 0x7fa95f856340>
+2026/11/28 12:17:56:450  Window <NSWindow: 0x7fa95fa29070> level NSModalPanelWindowLevel (8) changed to NSMainMenuWindowLevel+6 (30), elevateWindowLevels=0
+2026/11/28 12:17:56:450  Window <NSWindow: 0x7fa95fa29070> setLevel: 8 → 30 (elevateWindowLevels=0)
+2026/11/28 12:17:56:714  isActive property of SEB changed!
+2026/11/28 12:17:56:804  Created new WKWebViewConfiguration <WKWebViewConfiguration: 0x7fa95e76a1c0; processPool = <WKProcessPool: 0x7fa95e8a1000; configuration = <_WKProcessPoolConfiguration: 0x60000379a7c0>>; preferences = <WKPreferences: 0x600003085830>>
+2026/11/28 12:17:56:817  Started application Safe Exam Browser Graphics and Media with bundle ID: com.apple.WebKit.GPU
+2026/11/28 12:17:56:828  SEB got active
+2026/11/28 12:17:56:932  Not terminating instance of WebKit networking process started by SEB
+2026/11/28 12:17:56:970  -[SEBBrowserController resetAllCookies] Cookies, caches, credential stores and WKWebsiteDataTypes were reset
+2026/11/28 12:17:56:971  -[SEBBrowserController init] Cookies, caches and credential stores have been reset
+2026/11/28 12:17:56:971  -[SEBBrowserController resetAllCookies] Cookies, caches, credential stores and WKWebsiteDataTypes were reset
+2026/11/28 12:17:57:018  System model ID: Macmini6,2
+2026/11/28 12:17:57:018  Current Settings: Maximum allowed displays: 1, use built-in display.
+2026/11/28 12:17:57:033  Display Unknown Display (ID 25165824) from vendor 4102 with Resolution 1920.000000 x 1080.000000
+ is built-in
+ is main
+ is not mirrored
+ is not HW mirrored
+ is not always mirrored
+2026/11/28 12:17:57:033  Display Unknown Display (ID 25165824) is claiming to be built-in
+2026/11/28 12:17:57:033  All available screens: (
+    "<NSScreen: 0x6000026cb420>"
+)
+2026/11/28 12:17:57:033  Use built-in option set, using display with ID 25165824
+2026/11/28 12:17:57:033  Found matching screen (<NSScreen: 0x6000026cb420>) for main display (ID 0)
+2026/11/28 12:17:57:033  Move all browser windows to new main screen <NSScreen: 0x6000026cb420>.
+2026/11/28 12:17:57:038  Adjusting screen locking
+2026/11/28 12:17:57:038  -[SEBController closeCoveringWindows:]: (null)
+2026/11/28 12:17:57:295  Default browser user agent string: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15
+2026/11/28 12:17:58:493  Attempting to close About Window <AboutWindowController: 0x60000291e6f0>
+2026/11/28 12:18:09:605  -[SEBController conditionallyInitSEBWithCallback:selector:]
+2026/11/28 12:18:09:895  Using lockdownModePolicyEnforceClassic
+2026/11/28 12:18:09:896  -[SEBController checkMinMacOSVersion]: Is running on macOS version with index 10 allowed?
+2026/11/28 12:18:09:896  -[SEBController checkMinMacOSVersion]: Is running on macOS version with allow major version 12, minor version 0, patch version 0 allowed?
+2026/11/28 12:18:09:896  -[SEBController checkMinMacOSVersion]: Running on current macOS version is allowed.
+2026/11/28 12:18:09:896  SEB was started up from this path: /Applications/Safe Exam Browser.app
+2026/11/28 12:18:09:897  SEB was started up from an Applications folder.
+2026/11/28 12:18:09:903  Running applications at session start (34 total):
+2026/11/28 12:18:09:904    loginwindow (bundle ID: com.apple.loginwindow)
+2026/11/28 12:18:09:904    ViewBridgeAuxiliary (bundle ID: com.apple.ViewBridgeAuxiliary)
+2026/11/28 12:18:09:905    universalaccessd (bundle ID: (no bundle ID))
+2026/11/28 12:18:09:905    SystemUIServer (bundle ID: com.apple.systemuiserver)
+2026/11/28 12:18:09:906    CoreServicesUIAgent (bundle ID: com.apple.coreservices.uiagent)
+2026/11/28 12:18:09:906    WindowManager (bundle ID: com.apple.WindowManager)
+2026/11/28 12:18:09:907    Control Center (bundle ID: com.apple.controlcenter)
+2026/11/28 12:18:09:907    Dock (bundle ID: com.apple.dock)
+2026/11/28 12:18:09:908    talagentd (bundle ID: com.apple.talagent)
+2026/11/28 12:18:09:908    CoreLocationAgent (bundle ID: com.apple.CoreLocationAgent)
+2026/11/28 12:18:09:909    Finder (bundle ID: com.apple.finder)
+2026/11/28 12:18:09:910    Wallpaper (bundle ID: com.apple.wallpaper.agent)
+2026/11/28 12:18:09:911    QuickLookUIService (Finder) (bundle ID: com.apple.quicklook.QuickLookUIService)
+2026/11/28 12:18:09:911    TextInputMenuAgent (bundle ID: com.apple.TextInputMenuAgent)
+2026/11/28 12:18:09:912    AirPlay Screen Mirroring (bundle ID: com.apple.AirPlayUIAgent)
+2026/11/28 12:18:09:912    Dock Extra (bundle ID: com.apple.dock.extra)
+2026/11/28 12:18:09:913    CursorUIViewService (bundle ID: com.apple.TextInputUI.xpc.CursorUIViewService)
+2026/11/28 12:18:09:913    TextInputSwitcher (bundle ID: com.apple.TextInputSwitcher)
+2026/11/28 12:18:09:914    UIKitSystem (bundle ID: com.apple.UIKitSystemApp)
+2026/11/28 12:18:09:914    Single Sign-On (bundle ID: com.apple.AppSSOAgent)
+2026/11/28 12:18:09:915    Spotlight (bundle ID: com.apple.Spotlight)
+2026/11/28 12:18:09:915    chronod (bundle ID: com.apple.chronod)
+2026/11/28 12:18:09:916    SoftwareUpdateNotificationManager (bundle ID: com.apple.SoftwareUpdateNotificationManager)
+2026/11/28 12:18:09:916    IOUIAgent (bundle ID: com.apple.IOUIAgent)
+2026/11/28 12:18:09:917    AppSSODaemon (bundle ID: (no bundle ID))
+2026/11/28 12:18:09:917    Wi-Fi (bundle ID: com.apple.wifi.WiFiAgent)
+2026/11/28 12:18:09:918    BackgroundTaskManagementAgent (bundle ID: com.apple.backgroundtaskmanagement.agent)
+2026/11/28 12:18:09:918    SimulatorTrampoline (bundle ID: com.apple.CoreSimulator.SimulatorTrampoline)
+2026/11/28 12:18:09:919    com.apple.CoreSimulator.CoreSimulatorService (bundle ID: com.apple.CoreSimulator.CoreSimulatorService)
+2026/11/28 12:18:09:919    nsattributedstringagent (bundle ID: com.apple.textkit.nsattributedstringagent)
+2026/11/28 12:18:09:919    Safe Exam Browser (bundle ID: org.safeexambrowser.SafeExamBrowser)
+2026/11/28 12:18:09:920    Safe Exam Browser Graphics and Media (bundle ID: com.apple.WebKit.GPU)
+2026/11/28 12:18:09:920    Safe Exam Browser Networking (bundle ID: com.apple.WebKit.Networking)
+2026/11/28 12:18:09:921  hasFullDiskAccess: TCC database readable - Full Disk Access granted.
+2026/11/28 12:18:09:922  -[SEBController addAccessibilityAppsToProhibitedApplicationsList]: App with Accessibility permission added to prohibited list: com.apple.dt.Xcode-Helper
+2026/11/28 12:18:09:922  -[SEBController terminateApplications:processes:starting:restarting:callback:selector:] starting: 1 restarting: 0 callback: <SEBController: 0x7fa95f047600> selector: didFinishLaunchingWithSettingsProcessesChecked
+2026/11/28 12:18:11:054  -[SEBController conditionallyContinueAfterTerminatingAppsWithCallback:restarting:selector:starting:] callback: <SEBController: 0x7fa95f047600> restarting: 0 selector: didFinishLaunchingWithSettingsProcessesChecked starting: 1
+2026/11/28 12:18:11:054  -[SEBController conditionallyInitSEBProcessesCheckedWithCallback:selector:]
+2026/11/28 12:18:11:056  hasFullDiskAccess: TCC database readable - Full Disk Access granted.
+2026/11/28 12:18:11:056  hasFullDiskAccess: TCC database readable - Full Disk Access granted.
+2026/11/28 12:18:11:057  hasFullDiskAccess: TCC database readable - Full Disk Access granted.
+2026/11/28 12:18:11:097  Download directory can be accessed.
+2026/11/28 12:18:11:098  Configured download directory /Users/runner/Downloads
+2026/11/28 12:18:11:098  -[SEBController conditionallyInitSEBPermissionsCheckWithCallback:selector:]
+2026/11/28 12:18:11:115  Running on macOS 10.15.4 or newer, may use AAC if allowed in current settings.
+2026/11/28 12:18:11:116  Using lockdownModePolicyEnforceClassic
+2026/11/28 12:18:11:116  _isAACEnabled == true, attempting to close cap (background covering) windows, which might have been open from a previous SEB session.
+2026/11/28 12:18:11:116  -[SEBController closeCoveringWindows:]: (null)
+2026/11/28 12:18:11:116  isAACEnabled = 0
+2026/11/28 12:18:11:116  -[SEBController initSEBProcessesCheckedWithCallback:selector:] callback: <SEBController: 0x7fa95f047600> selector: didFinishLaunchingWithSettingsProcessesChecked
+2026/11/28 12:18:11:116  -[SEBController initSEBProcessesCheckedWithCallback:selector:]: isAACEnabled = false, using SEB kiosk mode
+2026/11/28 12:18:11:127  System model ID: Macmini6,2
+2026/11/28 12:18:11:127  Current Settings: Maximum allowed displays: 1, use built-in display.
+2026/11/28 12:18:11:132  Display Unknown Display (ID 25165824) from vendor 4102 with Resolution 1920.000000 x 1080.000000
+ is built-in
+ is main
+ is not mirrored
+ is not HW mirrored
+ is not always mirrored
+2026/11/28 12:18:11:132  Display Unknown Display (ID 25165824) is claiming to be built-in
+2026/11/28 12:18:11:132  All available screens: (
+    "<NSScreen: 0x6000026cb420>"
+)
+2026/11/28 12:18:11:132  Use built-in option set, using display with ID 25165824
+2026/11/28 12:18:11:132  Found matching screen (<NSScreen: 0x6000026cb420>) for main display (ID 0)
+2026/11/28 12:18:11:132  Move all browser windows to new main screen <NSScreen: 0x6000026cb420>.
+2026/11/28 12:18:11:136  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.speech.recognition.AppleSpeechRecognition.prefs
+2026/11/28 12:18:11:137  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.assistant.support
+2026/11/28 12:18:11:142  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.assistant.support
+2026/11/28 12:18:11:145  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.Spotlight
+2026/11/28 12:18:11:146  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.controlcenter
+2026/11/28 12:18:11:152  -[SEBController setElevateWindowLevels]: allowSwitchToApplications=0, _isAACEnabled=0, _wasAACEnabled=0 → elevateWindowLevels=1, privateUserDefaults=0
+2026/11/28 12:18:11:153  -[SEBController startKioskMode]
+2026/11/28 12:18:11:155  startKioskMode switchToApplications 0
+2026/11/28 12:18:11:155  -[SEBController startKioskModeThirdPartyAppsAllowed:overrideShowMenuBar:]
+2026/11/28 12:18:11:155  NSApp setPresentationOptions: 372
+2026/11/28 12:18:11:167  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:11:172  String saved from pasteboard
+2026/11/28 12:18:11:173  Private clipboard disabled: not clearing the system pasteboard.
+2026/11/28 12:18:11:176  SEBController openSEBDock: dock enabled
+2026/11/28 12:18:11:176  [SEBDockController init]
+2026/11/28 12:18:11:181  [SEBDockController setLeftItems: (
+    "<SEBDockItem: 0x6000026bd2c0>"
+)]
+2026/11/28 12:18:11:182  Dock Item Label View frame size: 150.000000, 27.000000 at origin: 0.000000, -3.000000
+2026/11/28 12:18:11:182  Dock Item Label Popover content size: 150.000000, 27.000000
+2026/11/28 12:18:11:189  [SEBDockController setRightItems: (
+    "<SEBDockItem: 0x6000026be280>",
+    "<SEBDockItem: 0x6000026beb80>",
+    "<SEBDockItemTime: 0x600002c9cd80>"
+)]
+2026/11/28 12:18:11:191  [SEBDockController showDock]
+2026/11/28 12:18:11:198  -[SEBController coverScreens] Open background windows on all available screens
+2026/11/28 12:18:11:199  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:11:199  Opening background covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 26
+2026/11/28 12:18:11:202  Cap window <CapWindowController: 0x6000030c4a20> init.
+2026/11/28 12:18:11:203  -[NSUserDefaults(SEBEncryptedUserDefaults) valueForDefaultsDomain:key:] addSuiteNamed: com.apple.screencapture
+2026/11/28 12:18:11:206  Current screencapture location: (null)
+2026/11/28 12:18:11:212  There are 488 running BSD processes (401 unique names): 
+(
+    "",
+    accessoryupdaterd,
+    accountsd,
+    addonsd,
+    adid,
+    adprivacyd,
+    AirPlayUIAgent,
+    AirPlayXPCHelper,
+    airportd,
+    akd,
+    amfid,
+    AMPDeviceDiscoveryAgent,
+    amsaccountsd,
+    amsengagementd,
+    analyticsagent,
+    analyticsd,
+    aned,
+    aneuserd,
+    ankacpd,
+    ankarund,
+    apfsd,
+    APFSUserAgent,
+    appleaccountd,
+    AppleCredentialManagerDaemon,
+    appleeventsd,
+    applekeystored,
+    AppleSpell,
+    AppPredictionIntentsHelperService,
+    AppSSOAgent,
+    AppSSODaemon,
+    appstoreagent,
+    askpermissiond,
+    aslmanager,
+    ASPCarryLog,
+    AssetCache,
+    AssetCacheLocatorService,
+    AssetCacheTetheratorService,
+    "assistant_cdmd",
+    assistantd,
+    AUCrashHandlerService,
+    audioaccessoryd,
+    audioclocksyncd,
+    AudioComponentRegistrar,
+    authd,
+    autofsd,
+    "automationmode-writer",
+    automountd,
+    avconferenced,
+    awdd,
+    axassetsd,
+    BackgroundTaskManagementAgent,
+    backgroundtaskmanagementd,
+    "backupd-helper",
+    bash,
+    BiomeAgent,
+    biomed,
+    biomesyncd,
+    bird,
+    bluetoothd,
+    bluetoothuserd,
+    bootinstalld,
+    calaccessd,
+    CalendarIntentsExtension,
+    CalendarWidgetExtension,
+    CallHistoryPluginHelper,
+    callservicesd,
+    cameracaptured,
+    CarbonComponentScannerXPC,
+    CategoriesService,
+    cdpd,
+    cfprefsd,
+    chronod,
+    cloudd,
+    CloudTelemetryService,
+    "colorsync.displayservices",
+    colorsyncd,
+    "com.apple.accessibility.mediaaccessibilityd",
+    "com.apple.AmbientDisplayAgent",
+    "com.apple.AppleUserHIDDrivers",
+    "com.apple.AppStoreDaemon.StorePrivilegedODRService",
+    "com.apple.audio.ComponentTagHelper",
+    "com.apple.audio.Core-Audio-Driver-Service",
+    "com.apple.audio.DriverHelper",
+    "com.apple.audio.SandboxHelper",
+    "com.apple.cmio.registerassistantservice",
+    "com.apple.CodeSigningHelper",
+    "com.apple.ColorSyncXPCAgent",
+    "com.apple.CoreSimulator.CoreSimulatorService",
+    "com.apple.dock.extra",
+    "com.apple.DriverKit-IOUserDockChannelSerial",
+    "com.apple.FaceTime.FTConversationService",
+    "com.apple.geod",
+    "com.apple.hiservices-xpcservice",
+    "com.apple.ifdreader",
+    "com.apple.MobileSoftwareUpdate.CleanupPreparePathService",
+    "com.apple.quicklook.ThumbnailsAgent",
+    "com.apple.sbd",
+    "com.apple.SiriTTSService.TrialProxy",
+    "com.apple.StreamingUnzipService.privileged",
+    "com.apple.WebKit.GPU",
+    "com.apple.WebKit.Networking",
+    CommCenter,
+    commerce,
+    configd,
+    contactsd,
+    contactsdonationagent,
+    containermanagerd,
+    "containermanagerd_system",
+    ContextService,
+    ContextStoreAgent,
+    contextstored,
+    ContinuityCaptureAgent,
+    ControlCenter,
+    copypaste,
+    coreaudiod,
+    coreauthd,
+    corebrightnessd,
+    CoreDeviceService,
+    coreduetd,
+    CoreLocationAgent,
+    coreservicesd,
+    CoreServicesUIAgent,
+    corespeechd,
+    "corespeechd_system",
+    corespotlightd,
+    coresymbolicationd,
+    countryd,
+    CrashReporterSupportHelper,
+    cryptexd,
+    csnameddatad,
+    ctkahp,
+    ctkd,
+    CursorUIViewService,
+    CVMServer,
+    dasd,
+    dataaccessd,
+    deleted,
+    "deleted_helper",
+    devicecheckd,
+    deviceinterfaced,
+    diagnosticextensionsd,
+    "diagnostics_agent",
+    dirhelper,
+    diskarbitrationd,
+    diskimagescontroller,
+    diskimagesiod,
+    DiskManagementSubscriber,
+    DiskUnmountWatcher,
+    displaypolicyd,
+    distnoted,
+    DistributionHelper,
+    dmd,
+    Dock,
+    donotdisturbd,
+    duetexpertd,
+    eligibilityd,
+    endpointsecurityd,
+    extensionkitservice,
+    fairplaydeviceidentityd,
+    familycircled,
+    filecoordinationd,
+    fileproviderd,
+    financed,
+    Finder,
+    findmybeaconingd,
+    findmydeviced,
+    findmylocateagent,
+    FindMyMacd,
+    followupd,
+    fontd,
+    fontworker,
+    fseventsd,
+    "fskit_helper",
+    fudHelperAgent,
+    gamecontrolleragentd,
+    gamecontrollerd,
+    generativeexperiencesd,
+    geodMachServiceBridge,
+    GSSCred,
+    heard,
+    helpd,
+    hidd,
+    homed,
+    "hosted-compute-agent",
+    icdd,
+    icloudmailagent,
+    iCloudNotificationAgent,
+    iconservicesagent,
+    iconservicesd,
+    identityservicesd,
+    idleassetsd,
+    imagent,
+    IMDPersistenceAgent,
+    imklaunchagent,
+    inputanalyticsd,
+    installcoordinationd,
+    installd,
+    intelligentroutingd,
+    InteractiveLegacyProfilesSubscriber,
+    IOUIAgent,
+    itunescloudd,
+    KernelEventAgent,
+    "kernelmanager_helper",
+    kernelmanagerd,
+    keybagd,
+    keyboardservicesd,
+    "knowledge-agent",
+    KonaSynthesizer,
+    launchd,
+    launchservicesd,
+    LegacyProfilesSubscriber,
+    linkd,
+    localizationswitcherd,
+    localspeechrecognition,
+    locationd,
+    lockdownmoded,
+    logd,
+    "logd_helper",
+    logind,
+    loginwindow,
+    lsd,
+    MacinTalkAUSP,
+    maild,
+    ManagedConfigurationFilesSubscriber,
+    ManagedSettingsAgent,
+    ManagementTestSubscriber,
+    MauiAUSP,
+    mdbulkimport,
+    mDNSResponder,
+    mDNSResponderHelper,
+    mds,
+    "mds_stores",
+    "mdworker_shared",
+    mdwrite,
+    mediaanalysisd,
+    mediaremoteagent,
+    mediaremoted,
+    MENotificationAgent,
+    MessagesActionExtension,
+    milod,
+    mlhostd,
+    mobileassetd,
+    mobiletimerd,
+    ModelCatalogAgent,
+    modelcatalogd,
+    MTLAssetUpgraderD,
+    MTLCompilerService,
+    naturallanguaged,
+    ndoagent,
+    neagent,
+    nearbyd,
+    nehelper,
+    nesessionmanager,
+    netbiosd,
+    networkserviceproxy,
+    newsd,
+    NewsToday2,
+    nfcd,
+    notifyd,
+    nsattributedstringagent,
+    nsurlsessiond,
+    "online-auth-agent",
+    opendirectoryd,
+    osanalyticshelper,
+    "parsec-fbf",
+    parsecd,
+    PasscodeSettingsSubscriber,
+    PasswordBreachAgent,
+    pboard,
+    pbs,
+    peopled,
+    PerfPowerTelemetryClientRegistrationService,
+    photolibraryd,
+    pkd,
+    PlugInLibraryService,
+    powerd,
+    powerexperienced,
+    PowerUIAgent,
+    proactived,
+    promotedcontentd,
+    QuickLookUIService,
+    rapportd,
+    remindd,
+    remoted,
+    remotemanagementd,
+    remotepairingd,
+    RemotePairingDataVaultHelper,
+    replayd,
+    replicatord,
+    ReportCrash,
+    revisiond,
+    routined,
+    rpcsvchost,
+    rtcreportingd,
+    "Runner.Listener",
+    "Runner.Worker",
+    runningboardd,
+    SafariBookmarksSyncAgent,
+    SafariLinkExtension,
+    "Safe Exam Browser",
+    SafeEjectGPUAgent,
+    SafeEjectGPUService,
+    sandboxd,
+    ScopedBookmarkAgent,
+    ScreenSharingSubscriber,
+    ScreenTimeAgent,
+    searchpartyd,
+    searchpartyuseragent,
+    secd,
+    secinitd,
+    securityd,
+    "securityd_system",
+    SecuritySubscriber,
+    seld,
+    SetStoreUpdateService,
+    sharedfilelistd,
+    sharingd,
+    simdiskimaged,
+    "SimLaunchHost.x86",
+    SimulatorTrampoline,
+    SiriAUSP,
+    siriinferenced,
+    siriknowledged,
+    SiriSuggestionsBookkeepingService,
+    sleep,
+    smd,
+    sociallayerd,
+    socketfilterfw,
+    softwareupdated,
+    SoftwareUpdateNotificationManager,
+    SoftwareUpdateSubscriber,
+    "spindump_agent",
+    Spotlight,
+    spotlightknowledged,
+    StatusKitAgent,
+    StocksKitService,
+    storagekitd,
+    sudo,
+    suggestd,
+    suhelperd,
+    swcd,
+    symptomsd,
+    "symptomsd-diag",
+    syncdefaultsd,
+    sysextd,
+    syslogd,
+    sysmond,
+    syspolicyd,
+    "system_installd",
+    systemsoundserverd,
+    systemstats,
+    systemstatusd,
+    SystemUIServer,
+    talagentd,
+    taskgated,
+    tccd,
+    TextInputMenuAgent,
+    TextInputSwitcher,
+    thermalmonitord,
+    timed,
+    transparencyd,
+    triald,
+    "triald_system",
+    trustd,
+    trustdFileHelper,
+    UARPUpdaterServiceAFU,
+    UARPUpdaterServiceDFU,
+    UARPUpdaterServiceDisplay,
+    UARPUpdaterServiceHID,
+    UARPUpdaterServiceLegacyAudio,
+    UARPUpdaterServiceUSBPD,
+    UIKitSystem,
+    universalaccessd,
+    UsageTrackingAgent,
+    usbd,
+    usbmuxd,
+    useractivityd,
+    UserEventAgent,
+    usermanagerd,
+    usernoted,
+    usernotificationsd,
+    UVCAssistant,
+    ViewBridgeAuxiliary,
+    voicebankingd,
+    WallpaperAgent,
+    wallpaperexportd,
+    WallpaperImageExtension,
+    "WardaSynthesizer_x86_64",
+    warmd,
+    weatherd,
+    WeatherWidget,
+    webprivacyd,
+    WiFiAgent,
+    WiFiCloudAssetsXPCService,
+    wifip2pd,
+    WindowManager,
+    WindowServer,
+    WirelessRadioManagerd,
+    WorldClockWidget,
+    writeconfig,
+    XProtectPluginService
+)
+2026/11/28 12:18:11:213  -[SEBController startProcessWatcher]
+2026/11/28 12:18:11:213  -[SEBController startWindowWatcher]
+2026/11/28 12:18:11:214  -[SEBController didFinishLaunchingWithSettingsProcessesChecked] openMainBrowserWindow
+2026/11/28 12:18:11:214  -[SEBController startExamWithFallback:]
+2026/11/28 12:18:11:214  -[SEBController startExamAccessibilityCheckWithFallback:]
+2026/11/28 12:18:11:238  NSHTTPCookieAcceptPolicyOnlyFromMainDocumentDomain
+2026/11/28 12:18:11:239  Open MainBrowserWindow with browserViewMode: 1
+2026/11/28 12:18:11:239  Open MainBrowserWindow with start URL: https://safeexambrowser.org/start
+2026/11/28 12:18:11:345  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30> did become key
+2026/11/28 12:18:11:346  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30> did become main
+2026/11/28 12:18:11:347  Reinforcing the kiosk mode was requested
+2026/11/28 12:18:11:347  -[SEBController switchKioskModeAppsAllowed:overrideShowMenuBar:] allowApps: 1 overrideShowMenuBar: 0
+2026/11/28 12:18:11:347  -[SEBController startKioskModeThirdPartyAppsAllowed:overrideShowMenuBar:]
+2026/11/28 12:18:11:348  NSApp setPresentationOptions: 332
+2026/11/28 12:18:11:355  windowDidChangeScreen from previous <NSScreen: 0x6000026bccc0> to <NSScreen: 0x6000026c5aa0>, level 0
+2026/11/28 12:18:11:355  -[SEBBrowserWindowController adjustWindowForScreen:moveBack:] newScreen: <NSScreen: 0x6000026c5aa0> moveBack: 0 (previous screen: <NSScreen: 0x6000026bccc0>)
+2026/11/28 12:18:11:356  Usable screen frame (considering menu bar & SEB dock): {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:11:357  Adjusted window frame for new screen to: {
+    Height = 1015;
+    Width = 1000;
+    X = 920;
+    Y = 40;
+}
+2026/11/28 12:18:11:357  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 1
+2026/11/28 12:18:11:357  -[SEBController changeWindowLevels:] allowApps: 1
+2026/11/28 12:18:11:357  -[SEBOSXBrowserController browserWindowsChangeLevelAllowApps:] allowApps: 1
+2026/11/28 12:18:11:357  -[SEBOSXBrowserController setLevelForBrowserWindow:elevateLevels:] browserWindow: (null) elevateLevels: 0
+2026/11/28 12:18:11:359  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:11:360  requestedReinforceKioskMode: Reopening cap windows.
+2026/11/28 12:18:11:363  -[SEBController coverScreens] Open background windows on all available screens
+2026/11/28 12:18:11:366  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:11:366  Opening background covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 0
+2026/11/28 12:18:11:369  Cap window <CapWindowController: 0x6000030cd7a0> init.
+2026/11/28 12:18:11:370  -[SEBController closeCoveringWindows:]: (
+    "<NSWindow: 0x7fa95fa6e350>"
+)
+2026/11/28 12:18:11:371  -[SEBController setElevateWindowLevels]: allowSwitchToApplications=0, _isAACEnabled=0, _wasAACEnabled=0 → elevateWindowLevels=1, privateUserDefaults=0
+2026/11/28 12:18:11:372  -[SEBController switchKioskModeAppsAllowed:overrideShowMenuBar:] allowApps: 0 overrideShowMenuBar: 0
+2026/11/28 12:18:11:372  -[SEBController startKioskModeThirdPartyAppsAllowed:overrideShowMenuBar:]
+2026/11/28 12:18:11:373  NSApp setPresentationOptions: 372
+2026/11/28 12:18:11:378  windowDidChangeScreen from previous <NSScreen: 0x6000026c5aa0> to <NSScreen: 0x6000026ba340>, level 0
+2026/11/28 12:18:11:378  -[SEBBrowserWindowController adjustWindowForScreen:moveBack:] newScreen: <NSScreen: 0x6000026ba340> moveBack: 0 (previous screen: <NSScreen: 0x6000026c5aa0>)
+2026/11/28 12:18:11:381  Usable screen frame (considering menu bar & SEB dock): {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:11:381  Adjusted window frame for new screen to: {
+    Height = 1015;
+    Width = 1000;
+    X = 920;
+    Y = 40;
+}
+2026/11/28 12:18:11:381  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:11:381  -[SEBController changeWindowLevels:] allowApps: 0
+2026/11/28 12:18:11:381  -[SEBOSXBrowserController browserWindowsChangeLevelAllowApps:] allowApps: 0
+2026/11/28 12:18:11:381  -[SEBOSXBrowserController setLevelForBrowserWindow:elevateLevels:] browserWindow: (null) elevateLevels: 1
+2026/11/28 12:18:11:383  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:11:402  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30>: Title of current Page: Safe Exam Browser 3.7.2b1
+2026/11/28 12:18:11:407  Opening modern WebView
+2026/11/28 12:18:11:413  WKWebViewConfiguration Optional(<WKWebViewConfiguration: 0x7fa95e76a1c0; processPool = <WKProcessPool: 0x7fa95e8a1000; configuration = <_WKProcessPoolConfiguration: 0x60000379a7c0>>; preferences = <WKPreferences: 0x600003085830>>)
+2026/11/28 12:18:11:421  -[SEBOSXBrowserController setLevelForBrowserWindow:elevateLevels:] browserWindow: <SEBBrowserWindow: 0x7fa95f8d3b30> elevateLevels: 1
+2026/11/28 12:18:11:430  Set main browser window: <SEBBrowserWindow: 0x7fa95f8d3b30>
+2026/11/28 12:18:11:439  -[SEBLockedViewController appendErrorString:withTime:configKey:]: Secure session was started
+ 2026-11-28 12:18:11  
+2026/11/28 12:18:11:462  -[SEBLockedViewController addLockedExam:configKey:]: Secure session was started
+2026/11/28 12:18:11:626  Application Window Server with bundle ID (null) has opened a window with level 2147483630
+2026/11/28 12:18:11:626  Check if application Window Server ((null)) is a signed system executable
+2026/11/28 12:18:11:636  Dynamically validated code signature of process with PID 156, status 0
+2026/11/28 12:18:11:636  Code signature of process with PID 156 was checked and it positively identifies macOS system software.
+2026/11/28 12:18:11:636  Yes, application Window Server ((null)) is a signed system executable
+2026/11/28 12:18:11:834  webView decidePolicyFor navigationAction: Target frame nil, URL: nil
+2026/11/28 12:18:11:837  Checking for quit URL: comparing request URL 'https://safeexambrowser.org/start' (trimmed) with quit URL '' (trimmed)
+2026/11/28 12:18:11:933  System model ID: Macmini6,2
+2026/11/28 12:18:11:936  Current Settings: Maximum allowed displays: 1, use built-in display.
+2026/11/28 12:18:12:048  Display Unknown Display (ID 25165824) from vendor 4102 with Resolution 1920.000000 x 1080.000000
+ is built-in
+ is main
+ is not mirrored
+ is not HW mirrored
+ is not always mirrored
+2026/11/28 12:18:12:049  Display Unknown Display (ID 25165824) is claiming to be built-in
+2026/11/28 12:18:12:050  All available screens: (
+    "<NSScreen: 0x6000026ba340>"
+)
+2026/11/28 12:18:12:050  Use built-in option set, using display with ID 25165824
+2026/11/28 12:18:12:052  Found matching screen (<NSScreen: 0x6000026ba340>) for main display (ID 0)
+2026/11/28 12:18:12:052  Move all browser windows to new main screen <NSScreen: 0x6000026ba340>.
+2026/11/28 12:18:12:083  Adjusting screen locking
+2026/11/28 12:18:12:083  -[SEBController coverScreens] Open background windows on all available screens
+2026/11/28 12:18:12:084  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:12:084  Opening background covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 26
+2026/11/28 12:18:12:089  Cap window <CapWindowController: 0x6000030c60a0> init.
+2026/11/28 12:18:12:090  -[SEBController closeCoveringWindows:]: (
+    "<NSWindow: 0x7fa95fa7e6a0>"
+)
+2026/11/28 12:18:12:090  [SEBDockController moveDockToScreen: <NSScreen: 0x6000026ba340>]
+2026/11/28 12:18:12:275  webView decidePolicyFor navigationAction: Target frame nil, URL: nil
+2026/11/28 12:18:12:276  Checking for quit URL: comparing request URL 'https://safeexambrowser.org/start' (trimmed) with quit URL '' (trimmed)
+2026/11/28 12:18:12:461  Main frame load of https://safeexambrowser.org/start/ returned HTTP status code 200
+2026/11/28 12:18:12:481  WKWebView didCommit
+2026/11/28 12:18:12:481  updateKeyJSVariables: Frame URL https://safeexambrowser.org/start/
+2026/11/28 12:18:12:481  updateKeyJSVariables: Frame URL https://safeexambrowser.org/start/
+2026/11/28 12:18:12:500  webView decidePolicyFor navigationAction: Target frame nil, URL: nil
+2026/11/28 12:18:12:500  Checking for quit URL: comparing request URL 'https://safeexambrowser.org/start/start_en.html' (trimmed) with quit URL '' (trimmed)
+2026/11/28 12:18:12:662  Main frame load of https://safeexambrowser.org/start/start_en.html returned HTTP status code 200
+2026/11/28 12:18:12:668  WKWebView didCommit
+2026/11/28 12:18:12:668  updateKeyJSVariables: Frame URL https://safeexambrowser.org/start/start_en.html
+2026/11/28 12:18:12:668  updateKeyJSVariables: Frame URL https://safeexambrowser.org/start/start_en.html
+2026/11/28 12:18:12:677  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30>: Title of current Page: Safe Exam Browser 3.7.2b1  —  Safe Exam Browser
+2026/11/28 12:18:13:255  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30>: Title of current Page: Safe Exam Browser 3.7.2b1  —  Safe Exam Browser
+2026/11/28 12:18:13:528  -[SEBController performAfterStartActions:]
+2026/11/28 12:18:13:528  Performing after start actions
+2026/11/28 12:18:13:528  Reinforcing the kiosk mode was requested
+2026/11/28 12:18:13:530  -[SEBController switchKioskModeAppsAllowed:overrideShowMenuBar:] allowApps: 1 overrideShowMenuBar: 0
+2026/11/28 12:18:13:530  -[SEBController startKioskModeThirdPartyAppsAllowed:overrideShowMenuBar:]
+2026/11/28 12:18:13:531  NSApp setPresentationOptions: 332
+2026/11/28 12:18:13:537  windowDidChangeScreen from previous <NSScreen: 0x6000026ba340> to <NSScreen: 0x6000026bd140>, level 27
+2026/11/28 12:18:13:537  -[SEBBrowserWindowController adjustWindowForScreen:moveBack:] newScreen: <NSScreen: 0x6000026bd140> moveBack: 0 (previous screen: <NSScreen: 0x6000026ba340>)
+2026/11/28 12:18:13:540  Usable screen frame (considering menu bar & SEB dock): {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:13:541  Adjusted window frame for new screen to: {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:13:541  Sending notification that main screen changed
+2026/11/28 12:18:13:541  [SEBDockController moveDockToScreen: <NSScreen: 0x6000026ba340>]
+2026/11/28 12:18:13:541  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 1
+2026/11/28 12:18:13:541  -[SEBController changeWindowLevels:] allowApps: 1
+2026/11/28 12:18:13:542  -[SEBOSXBrowserController browserWindowsChangeLevelAllowApps:] allowApps: 1
+2026/11/28 12:18:13:542  -[SEBOSXBrowserController setLevelForBrowserWindow:elevateLevels:] browserWindow: <SEBBrowserWindow: 0x7fa95f8d3b30> elevateLevels: 0
+2026/11/28 12:18:13:547  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:13:547  requestedReinforceKioskMode: Reopening cap windows.
+2026/11/28 12:18:13:551  -[SEBController coverScreens] Open background windows on all available screens
+2026/11/28 12:18:13:554  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:13:554  Opening background covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 0
+2026/11/28 12:18:13:557  Cap window <CapWindowController: 0x60000309f4e0> init.
+2026/11/28 12:18:13:558  -[SEBController closeCoveringWindows:]: (
+    "<NSWindow: 0x7fa95fa6e350>"
+)
+2026/11/28 12:18:13:558  -[SEBController setElevateWindowLevels]: allowSwitchToApplications=0, _isAACEnabled=0, _wasAACEnabled=0 → elevateWindowLevels=1, privateUserDefaults=0
+2026/11/28 12:18:13:559  -[SEBController switchKioskModeAppsAllowed:overrideShowMenuBar:] allowApps: 0 overrideShowMenuBar: 0
+2026/11/28 12:18:13:559  -[SEBController startKioskModeThirdPartyAppsAllowed:overrideShowMenuBar:]
+2026/11/28 12:18:13:561  NSApp setPresentationOptions: 372
+2026/11/28 12:18:13:567  windowDidChangeScreen from previous <NSScreen: 0x6000026bd140> to <NSScreen: 0x600002697d20>, level 0
+2026/11/28 12:18:13:567  -[SEBBrowserWindowController adjustWindowForScreen:moveBack:] newScreen: <NSScreen: 0x600002697d20> moveBack: 0 (previous screen: <NSScreen: 0x6000026bd140>)
+2026/11/28 12:18:13:570  Usable screen frame (considering menu bar & SEB dock): {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:13:570  Adjusted window frame for new screen to: {
+    Height = 1040;
+    Width = 1920;
+    X = 0;
+    Y = 40;
+}
+2026/11/28 12:18:13:570  Sending notification that main screen changed
+2026/11/28 12:18:13:570  [SEBDockController moveDockToScreen: <NSScreen: 0x6000026ba340>]
+2026/11/28 12:18:13:571  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:13:571  -[SEBController changeWindowLevels:] allowApps: 0
+2026/11/28 12:18:13:571  -[SEBOSXBrowserController browserWindowsChangeLevelAllowApps:] allowApps: 0
+2026/11/28 12:18:13:571  -[SEBOSXBrowserController setLevelForBrowserWindow:elevateLevels:] browserWindow: <SEBBrowserWindow: 0x7fa95f8d3b30> elevateLevels: 1
+2026/11/28 12:18:13:574  -[SEBController adjustModalAlertWindowLevels:] allowSwitchToThirdPartyApps: 0
+2026/11/28 12:18:13:643  Started application Open and Save Panel Service with bundle ID: com.apple.appkit.xpc.openAndSavePanelService
+2026/11/28 12:18:14:264  Started application QuickLookUIService (Open and Save Panel Service (Safe Exam Browser)) with bundle ID: com.apple.quicklook.QuickLookUIService
+2026/11/28 12:18:14:532  System model ID: Macmini6,2
+2026/11/28 12:18:14:533  Current Settings: Maximum allowed displays: 1, use built-in display.
+2026/11/28 12:18:14:550  Display Unknown Display (ID 25165824) from vendor 4102 with Resolution 1920.000000 x 1080.000000
+ is built-in
+ is main
+ is not mirrored
+ is not HW mirrored
+ is not always mirrored
+2026/11/28 12:18:14:612  Display Unknown Display (ID 25165824) is claiming to be built-in
+2026/11/28 12:18:14:620  All available screens: (
+    "<NSScreen: 0x600002697d20>"
+)
+2026/11/28 12:18:14:622  Use built-in option set, using display with ID 25165824
+2026/11/28 12:18:14:622  Found matching screen (<NSScreen: 0x600002697d20>) for main display (ID 0)
+2026/11/28 12:18:14:642  Move all browser windows to new main screen <NSScreen: 0x600002697d20>.
+2026/11/28 12:18:14:682  Adjusting screen locking
+2026/11/28 12:18:14:682  -[SEBController coverScreens] Open background windows on all available screens
+2026/11/28 12:18:14:683  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:14:683  Opening background covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 26
+2026/11/28 12:18:14:702  Cap window <CapWindowController: 0x6000030c61c0> init.
+2026/11/28 12:18:14:763  -[SEBController closeCoveringWindows:]: (
+    "<NSWindow: 0x7fa95f8c6c60>"
+)
+2026/11/28 12:18:14:764  [SEBDockController moveDockToScreen: <NSScreen: 0x600002697d20>]
+2026/11/28 12:18:47:984  Teacher Panel: screen color change detected (Тёмная тема), locking SEB.
+2026/11/28 12:18:48:011  -[SEBOSXLockedViewController setLockdownAlertTitle:Message:]: Изменены цвета экрана: Во время контрольной были изменены настройки цветов экрана (Тёмная тема). Позовите преподавателя: для продолжения нужен пароль разблокировки.
+2026/11/28 12:18:48:012  openLockdownWindows: didLockSEBTime 2026-11-28 12:18:48 +0000, didBecomeActiveTime (null)
+2026/11/28 12:18:48:012  Locking SEB with red frontmost covering windows
+2026/11/28 12:18:48:012  -[SEBController openCoveringWindows]
+2026/11/28 12:18:48:013  Screen is active, device description: {
+    NSDeviceBitsPerSample = 8;
+    NSDeviceColorSpaceName = NSCalibratedRGBColorSpace;
+    NSDeviceIsScreen = YES;
+    NSDeviceResolution = "NSSize: {72, 72}";
+    NSDeviceSize = "NSSize: {1920, 1080}";
+    NSScreenNumber = 25165824;
+}
+2026/11/28 12:18:48:013  Opening lockdown alert covering window with frame {
+    Height = 1080;
+    Width = 1920;
+    X = 0;
+    Y = 0;
+} and window level 1000
+2026/11/28 12:18:48:017  Cap window <CapWindowController: 0x600003096130> init.
+2026/11/28 12:18:48:017  BrowserWindow <SEBBrowserWindow: 0x7fa95f8d3b30> did resign key
+2026/11/28 12:18:48:017  Current key window: <CapWindow: 0x7fa95f9c0da0> with title 
+2026/11/28 12:18:48:025  Window <CapWindow: 0x7fa95f9c0da0> level NSModalPanelWindowLevel (8) changed to NSMainMenuWindowLevel+6 (30), elevateWindowLevels=1
+2026/11/28 12:18:48:025  Window <CapWindow: 0x7fa95f9c0da0> setLevel: 8 → 30 (elevateWindowLevels=1)
+2026/11/28 12:18:48:086  -[SEBLockedViewController appendErrorString:withTime:configKey:]: Screen colors changed: Тёмная тема
+ 2026-11-28 12:18:48  
+2026/11/28 12:18:55:965  Teacher Panel: screen color change detected (Тёмная тема), locking SEB.
+2026/11/28 12:18:55:966  -[SEBOSXLockedViewController setLockdownAlertTitle:Message:]: Изменены цвета экрана: Во время контрольной были изменены настройки цветов экрана (Тёмная тема). Позовите преподавателя: для продолжения нужен пароль разблокировки.
+2026/11/28 12:18:55:969  -[SEBLockedViewController appendErrorString:withTime:configKey:]: Screen colors changed: Тёмная тема
+ 2026-11-28 12:18:55  
