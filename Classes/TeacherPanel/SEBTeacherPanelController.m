@@ -268,12 +268,13 @@ static const CGFloat SEBTeacherWindowWidth = 620;
 - (void)showStartView
 {
     SEBTeacherSettings *settings = [SEBTeacherSettings sharedSettings];
-    self.levelLabel.stringValue = [NSString stringWithFormat:@"Уровень контроля: %@",
-                                   [SEBTeacherSettings titleForPreset:[settings matchingPreset]]];
+    self.levelLabel.stringValue = [NSString stringWithFormat:@"Уровень контроля: %@%@",
+                                   [SEBTeacherSettings titleForPreset:[settings matchingPreset]],
+                                   settings.fromServer ? @" · задан преподавателем в боте" : @""];
     NSString *url = settings.startURL;
     self.urlLabel.stringValue = url.length > 0
-        ? [NSString stringWithFormat:@"Адрес: %@", url]
-        : @"Адрес: из настроек SEB / .seb файла";
+        ? [NSString stringWithFormat:@"Адрес: %@ (если тест открыт не из Moodle)", url]
+        : @"Адрес: из теста Moodle / .seb файла";
     [self hidePasswordBox];
     [self setContent:self.startView height:380];
 }
@@ -738,6 +739,7 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
 @property (nonatomic, strong) NSButton *retryButton;
 @property (nonatomic, strong) NSProgressIndicator *spinner;
 @property (nonatomic, copy) NSString *botURL;
+@property (nonatomic, strong, nullable) NSMutableArray<NSString *> *servers;
 @property (nonatomic) BOOL busy;
 @end
 
@@ -754,16 +756,49 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
     return shared;
 }
 
-- (NSString *)serverURL
+- (NSString *)trimmedURL:(NSString *)url
 {
-    NSString *url = [[NSBundle mainBundle] objectForInfoDictionaryKey:@"SEBastianServerURL"];
-    if (![url isKindOfClass:[NSString class]] || url.length == 0) {
-        url = SEBAccessKeyDefaultServer;
-    }
     while ([url hasSuffix:@"/"]) {
         url = [url substringToIndex:url.length - 1];
     }
     return url;
+}
+
+/// Адреса сервера по порядку: если https не отвечает или отвечает чужой страницей
+/// (например, 503 от другого сайта на этом сервере), пробуем следующий.
+- (NSArray<NSString *> *)serverURLs
+{
+    if (!self.servers) {
+        NSString *custom = [[NSBundle mainBundle] objectForInfoDictionaryKey:@"SEBastianServerURL"];
+        NSMutableArray *list = [NSMutableArray new];
+        if ([custom isKindOfClass:[NSString class]] && custom.length > 0) {
+            [list addObject:[self trimmedURL:custom]];
+        }
+        for (NSString *url in @[SEBAccessKeyDefaultServer, @"http://seb.korova.pro"]) {
+            if (![list containsObject:url]) {
+                [list addObject:url];
+            }
+        }
+        self.servers = list;
+    }
+    return self.servers;
+}
+
+- (NSString *)serverURL
+{
+    return [self serverURLs].firstObject;
+}
+
+/// Настройки, которые преподаватель задал в боте (приходят в ответе gate/redeem).
+- (void)takeProfileFrom:(NSDictionary *)json
+{
+    if (![json isKindOfClass:[NSDictionary class]] || !json[@"profile"]) {
+        return;
+    }
+    NSDictionary *profile = [json[@"profile"] isKindOfClass:[NSDictionary class]] ? json[@"profile"] : nil;
+    [SEBTeacherSettings setServerProfile:profile];
+    [[SEBTeacherSettings sharedSettings] reload];
+    NSLog(@"[SEBastian] %@", profile ? @"Settings from the bot are used." : @"Settings from this Mac are used.");
 }
 
 #pragma mark Кэш режима (на случай, если сервер недоступен)
@@ -803,18 +838,28 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
            body:(nullable NSDictionary *)body
      completion:(void (^)(NSInteger status, NSDictionary * _Nullable json, NSError * _Nullable error))completion
 {
-    NSURL *url = [NSURL URLWithString:[[self serverURL] stringByAppendingString:path]];
+    [self request:path body:body serverIndex:0 completion:completion];
+}
+
+- (void)request:(NSString *)path
+           body:(nullable NSDictionary *)body
+    serverIndex:(NSUInteger)index
+     completion:(void (^)(NSInteger status, NSDictionary * _Nullable json, NSError * _Nullable error))completion
+{
+    NSArray<NSString *> *servers = [self serverURLs];
+    NSString *server = servers[index];
+    NSURL *url = [NSURL URLWithString:[server stringByAppendingString:path]];
     NSMutableURLRequest *request = [NSMutableURLRequest requestWithURL:url
                                                            cachePolicy:NSURLRequestReloadIgnoringLocalCacheData
-                                                       timeoutInterval:10];
+                                                       timeoutInterval:8];
     if (body) {
         request.HTTPMethod = @"POST";
         [request setValue:@"application/json" forHTTPHeaderField:@"Content-Type"];
         request.HTTPBody = [NSJSONSerialization dataWithJSONObject:body options:0 error:NULL];
     }
     NSURLSessionConfiguration *configuration = [NSURLSessionConfiguration ephemeralSessionConfiguration];
-    configuration.timeoutIntervalForRequest = 10;
-    configuration.timeoutIntervalForResource = 15;
+    configuration.timeoutIntervalForRequest = 8;
+    configuration.timeoutIntervalForResource = 12;
     NSURLSession *session = [NSURLSession sessionWithConfiguration:configuration];
     [[session dataTaskWithRequest:request completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
         NSInteger status = [response isKindOfClass:[NSHTTPURLResponse class]] ? ((NSHTTPURLResponse *)response).statusCode : 0;
@@ -826,7 +871,20 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
             }
         }
         dispatch_async(dispatch_get_main_queue(), ^{
-            completion(status, json, error);
+            // Ответ нашего сервера — всегда JSON с полем "ok". Иначе пробуем следующий адрес.
+            if (json[@"ok"] != nil) {
+                if (index > 0) {
+                    [self.servers removeObject:server];
+                    [self.servers insertObject:server atIndex:0];
+                    NSLog(@"[SEBastian] Using server %@", server);
+                }
+                completion(status, json, error);
+            } else if (index + 1 < servers.count) {
+                NSLog(@"[SEBastian] Server %@ is not usable (HTTP %ld): %@", server, (long)status, error.localizedDescription ?: @"");
+                [self request:path body:body serverIndex:index + 1 completion:completion];
+            } else {
+                completion(status, nil, error);
+            }
         });
     }] resume];
     [session finishTasksAndInvalidate];
@@ -862,6 +920,7 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
                 self.botURL = json[@"bot"];
             }
             [self storeRequired:required];
+            [self takeProfileFrom:json];
             if (required) {
                 [self showWindowWithError:nil offline:NO];
             } else {
@@ -1025,6 +1084,7 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
         [self setBusy:NO];
         if (status == 200 && [json[@"ok"] boolValue]) {
             NSLog(@"[SEBastian] Access key accepted.");
+            [self takeProfileFrom:json];
             [self finish:YES];
             return;
         }
@@ -1032,7 +1092,7 @@ static const CGFloat SEBAccessKeyWindowWidth = 460;
         if (!message) {
             message = status == 0
                 ? @"Нет связи с сервером SEBастьяна. Включи VPN и проверь интернет, потом попробуй ещё раз."
-                : [NSString stringWithFormat:@"Сервер ответил ошибкой (%ld). Попробуй ещё раз.", (long)status];
+                : [NSString stringWithFormat:@"Сервер SEBастьяна сейчас недоступен (ошибка %ld). Включи VPN и попробуй ещё раз через минуту.", (long)status];
         }
         self.errorLabel.stringValue = message;
         NSBeep();

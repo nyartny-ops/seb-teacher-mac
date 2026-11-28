@@ -139,7 +139,10 @@ static void SEBTeacherSwizzle(Class cls, SEL original, SEL replacement)
 @property (nonatomic, copy) NSDictionary *colorBaseline;
 @property (nonatomic, strong, nullable) NSTimer *colorTimer;
 @property (nonatomic) BOOL colorGuardRunning;
+@property (nonatomic, readwrite) BOOL fromServer;
 @end
+
+static NSDictionary *SEBTeacherServerProfile = nil;
 
 @implementation SEBTeacherSettings
 
@@ -510,7 +513,46 @@ static void SEBTeacherSwizzle(Class cls, SEL original, SEL replacement)
     return success;
 }
 
++ (void)setServerProfile:(NSDictionary *)profile
+{
+    @synchronized (self) {
+        SEBTeacherServerProfile = [profile isKindOfClass:[NSDictionary class]] ? profile.copy : nil;
+    }
+}
+
++ (NSDictionary *)serverProfile
+{
+    @synchronized (self) {
+        return SEBTeacherServerProfile;
+    }
+}
+
 - (void)reload
+{
+    [self loadFromDisk];
+    self.fromServer = NO;
+
+    NSDictionary *profile = [SEBTeacherSettings serverProfile];
+    if (!profile) {
+        return;
+    }
+    NSString *preset = [profile[@"preset"] isKindOfClass:[NSString class]] ? profile[@"preset"] : @"standard";
+    [self applyPreset:[preset isEqualToString:@"free"] ? SEBTeacherPresetFree :
+                      [preset isEqualToString:@"strict"] ? SEBTeacherPresetStrict : SEBTeacherPresetStandard];
+    NSDictionary *options = [profile[@"options"] isKindOfClass:[NSDictionary class]] ? profile[@"options"] : @{};
+    for (SEBTeacherOption *option in [SEBTeacherSettings allOptions]) {
+        id value = options[option.optionID];
+        if ([value isKindOfClass:[NSNumber class]]) {
+            self.optionValues[option.optionID] = @([value boolValue]);
+        }
+    }
+    self.startURL = [profile[@"startURL"] isKindOfClass:[NSString class]] ? profile[@"startURL"] : @"";
+    self.quitPasswordMode = [profile[@"quit"] isEqual:@"none"] ? SEBTeacherQuitPasswordNone : SEBTeacherQuitPasswordTeacher;
+    self.fromServer = YES;
+    NSLog(@"[TeacherPanel] Using settings from the SEBastian bot (%@, %lu changes)", preset, (unsigned long)options.count);
+}
+
+- (void)loadFromDisk
 {
     [self resetToDefaults];
 
@@ -648,9 +690,24 @@ static void SEBTeacherSwizzle(Class cls, SEL original, SEL replacement)
             break;
     }
 
-    // Адрес контрольной
+    // Moodle запускает тест кнопкой «Запустить Safe Exam Browser» уже внутри SEB — это перенастройка.
+    // Когда задан пароль выхода, SEB разрешает её только если она явно разрешена, иначе пишет,
+    // что перенастраивать SEB нельзя. Адрес перенастройки из теста (если есть) сохраняем.
+    setBool(@"examSessionReconfigureAllow", YES);
+    NSString *reconfigureURL = [p secureStringForKey:[SEBPrefix stringByAppendingString:@"examSessionReconfigureConfigURL"]];
+    if ([reconfigureURL stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]].length == 0) {
+        setString(@"examSessionReconfigureConfigURL", @"*");
+    }
+
+    // Адрес контрольной — только если SEB запущен без настроек теста. Если тест открыт из Moodle
+    // (.seb / sebs://), его собственный адрес главнее, иначе SEB уйдёт на страницу из панели.
     NSString *url = [self.startURL stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]];
-    if (url.length > 0) {
+    NSString *currentURL = [p secureStringForKey:[SEBPrefix stringByAppendingString:@"startURL"]] ?: @"";
+    BOOL defaultURL = currentURL.length == 0 || [currentURL rangeOfString:@"safeexambrowser.org/start" options:NSCaseInsensitiveSearch].location != NSNotFound;
+    if (url.length > 0 && defaultURL) {
+        if ([url rangeOfString:@"://"].location == NSNotFound) {
+            url = [@"https://" stringByAppendingString:url];
+        }
         setString(@"startURL", url);
     }
 
@@ -659,7 +716,7 @@ static void SEBTeacherSwizzle(Class cls, SEL original, SEL replacement)
         NSApp.appearance = self.forceLightAppearance ? [NSAppearance appearanceNamed:NSAppearanceNameAqua] : nil;
     }
 
-    NSLog(@"[TeacherPanel] Applied teacher settings (preset: %@)", [SEBTeacherSettings titleForPreset:[self matchingPreset]]);
+    NSLog(@"[TeacherPanel] Applied teacher settings (preset: %@%@)", [SEBTeacherSettings titleForPreset:[self matchingPreset]], self.fromServer ? @", from the bot" : @"");
 }
 
 

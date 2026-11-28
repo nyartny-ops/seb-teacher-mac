@@ -74,6 +74,14 @@ typedef NS_ENUM(NSInteger, SEBTeacherQuitPasswordMode) {
 - (SEBTeacherPreset)matchingPreset;
 - (void)resetToDefaults;
 
+/// Настройки, заданные преподавателем в боте SEBастьяна для текущего запуска:
+/// @{@"preset": @"free|standard|strict", @"options": @{id: @YES}, @"startURL": @"", @"quit": @"teacher|none"}.
+/// nil — настройки берутся с этого компьютера. После установки вызовите -reload.
++ (void)setServerProfile:(nullable NSDictionary *)profile;
++ (nullable NSDictionary *)serverProfile;
+/// YES — текущие значения пришли из бота.
+@property (nonatomic, readonly) BOOL fromServer;
+
 /// Сохранить на диск (с подписью HMAC). Возвращает NO при ошибке записи.
 - (BOOL)save;
 /// Перечитать с диска (если файл изменён вручную — откат к «Стандартному»).
